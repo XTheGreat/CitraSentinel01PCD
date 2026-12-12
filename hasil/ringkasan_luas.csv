@@ -1,0 +1,16 @@
+metode,wilayah,luas_ha,luas_km2,jumlah_bercak
+M0 Otsu global,AOI penuh,6449.95,64.4995,2029
+M0 Otsu global,Kec. Tanjung Morawa,3774.74,37.7474,1185
+M0 Otsu global,radius 1.5 km dari titik Dalu 10 B,211.76,2.1176,41
+M1 Otsu per-ubin,AOI penuh,1678.61,16.7861,759
+M1 Otsu per-ubin,Kec. Tanjung Morawa,1036.78,10.3678,494
+M1 Otsu per-ubin,radius 1.5 km dari titik Dalu 10 B,121.99,1.2199,22
+M2 Perubahan,AOI penuh,433.69,4.3369,225
+M2 Perubahan,Kec. Tanjung Morawa,259.0,2.59,144
+M2 Perubahan,radius 1.5 km dari titik Dalu 10 B,43.73,0.4373,24
+M3 Region growing,AOI penuh,426.24,4.2624,211
+M3 Region growing,Kec. Tanjung Morawa,252.75,2.5275,133
+M3 Region growing,radius 1.5 km dari titik Dalu 10 B,43.15,0.4315,22
+M4 Belum gelap 19 Okt,AOI penuh,219.98,2.1998,192
+M4 Belum gelap 19 Okt,Kec. Tanjung Morawa,116.33,1.1633,120
+M4 Belum gelap 19 Okt,radius 1.5 km dari titik Dalu 10 B,19.64,0.1964,21

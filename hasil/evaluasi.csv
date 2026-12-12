@@ -1,0 +1,6 @@
+metode,TP,FP,FN,TN,presisi,recall,IoU,akurasi
+M0 Otsu global,26,48,4,31,0.188,0.562,0.164,0.628
+M1 Otsu per-ubin,14,29,16,50,0.326,0.213,0.148,0.84
+M2 Perubahan,6,4,24,75,0.6,0.091,0.086,0.874
+M3 Region growing,6,4,24,75,0.6,0.091,0.086,0.874
+M4 Belum gelap 19 Okt,3,1,27,78,0.75,0.046,0.045,0.874

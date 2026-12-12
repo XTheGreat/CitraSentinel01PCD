@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!SentinelFlood_TanjungMorawa.ipynb
+!AOI.geojson
+!batas_tanjung_morawa.geojson
+!label_gt_bersama.csv
+!Tiff/
+!Tiff/*.tiff
+!hasil/
+!hasil/*
