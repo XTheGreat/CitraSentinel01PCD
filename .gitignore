@@ -1,6 +1,7 @@
 *
 !.gitignore
 !README.md
+!requirements.txt
 !SentinelFlood_TanjungMorawa.ipynb
 !AOI.geojson
 !batas_tanjung_morawa.geojson
@@ -8,4 +9,9 @@
 !Tiff/
 !Tiff/*.tiff
 !hasil/
-!hasil/*
+!hasil/*.csv
+!hasil/*.png
+!hasil/label_bersama.html
+hasil/label_gt*.csv
+!label_awal/
+!label_awal/pelabel_[123].csv

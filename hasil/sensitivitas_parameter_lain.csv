@@ -1,0 +1,15 @@
+parameter,nilai,metode,luas_kec_ha,bercak
+ukuran bercak minimum (px),10,M2,282.1,279
+ukuran bercak minimum (px),30,M2,259.0,144
+ukuran bercak minimum (px),60,M2,233.0,81
+ukuran bercak minimum (px),100,M2,210.1,51
+kernel morfologi,tanpa,M2,284.8,159
+kernel morfologi,radius 1,M2,259.0,144
+kernel morfologi,radius 2,M2,212.7,105
+"benih (selisih / VV, dB)",-5 / -14,M3,257.7,140
+"benih (selisih / VV, dB)",-6 / -15,M3,252.8,133
+"benih (selisih / VV, dB)",-8 / -17,M3,236.3,104
+"benih (selisih / VV, dB)",-10 / -18,M3,187.7,47
+ubin Otsu (px),100 (18 ubin),M1,937.1,425
+ubin Otsu (px),150 (6 ubin),M1,1036.8,494
+ubin Otsu (px),250 (2 ubin),M1,1071.9,509

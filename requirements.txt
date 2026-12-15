@@ -1,0 +1,12 @@
+# Python 3.14.7 (Windows x64)
+numpy==2.5.4
+scipy==1.18.1
+scikit-image==0.26.0
+opencv-python==5.0.0.93
+matplotlib==3.11.2
+tifffile==2026.11.16
+
+# Jupyter Notebook dan eksekusi seluruh sel dari terminal
+notebook==7.7.0
+ipykernel==7.4.0
+nbconvert==7.17.2
