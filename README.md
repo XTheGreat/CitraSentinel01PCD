@@ -124,5 +124,3 @@ Dari 120 titik sampel, terdapat 30 titik banjir, 79 bukan banjir, dan 11 ragu. E
 - Haralick, R. M., Shanmugam, K. dan Dinstein, I. (1973). Textural features for image classification. *IEEE Transactions on Systems, Man, and Cybernetics*, SMC-3(6), 610–621.
 - Freeman, H. (1961). On the encoding of arbitrary geometric configurations. *IRE Transactions on Electronic Computers*, EC-10(2), 260–268.
 - Olofsson, P. et al. (2014). Good practices for estimating area and assessing accuracy of land change. *Remote Sensing of Environment*, 148, 42–57.
-
-Penggunaan alat bantu AI dalam pengerjaan proyek dijelaskan pada lampiran laporan. Codex membantu menyiapkan dependensi, dokumentasi, dan pemeriksaan reproduksibilitas repositori.
